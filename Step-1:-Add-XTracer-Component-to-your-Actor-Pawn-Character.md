@@ -41,5 +41,22 @@ GetXTracerEndLocation is the end point of the trace! This is usually the end of 
 
 ***
 
+Now if you select the XTracer component, you will see Debug lines which is how your XTracer will work when you activate it!
 
+![image](https://github.com/user-attachments/assets/ed5521ac-54c5-4254-9487-b80990c57195)
 
+***
+
+In the Details panel, you can customize collision channels, radius, ignored Actor classes, and more! 
+
+![image](https://github.com/user-attachments/assets/f47ef7fd-88d4-443f-93b8-f431534e7c8f)
+
+***
+
+Also, in the Details panel in the XTracer component, find and add the OnXTracerHit delegate! This will be triggered when your XTracer detects any targets!
+
+![image](https://github.com/user-attachments/assets/e0fff3fc-35e4-4b07-9a11-ad23a7327326)
+
+![image](https://github.com/user-attachments/assets/73a99616-1186-4915-94ba-06926869af7e)
+
+***
